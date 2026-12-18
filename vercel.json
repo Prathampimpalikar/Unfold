@@ -1,0 +1,6 @@
+{
+  "crons": [
+    { "path": "/api/cron/release-holds", "schedule": "*/5 * * * *" },
+    { "path": "/api/cron/sync-confirmations", "schedule": "*/10 * * * *" }
+  ]
+}

@@ -1,0 +1,38 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js
+/.next/
+/out/
+next-env.d.ts
+
+# production
+/build
+
+# local environment and secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# logs and test output
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+/coverage
+*.tsbuildinfo
+
+# local tooling and package caches
+.npm/
+.cache/
+.local/
+.DS_Store
+.vscode/
+.idea/
+
+# database dumps may contain PII
+*.sql.dump
+*.backup
